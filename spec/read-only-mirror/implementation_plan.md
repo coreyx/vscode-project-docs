@@ -54,7 +54,7 @@ None at this time. The prototype (TASK-1) can raise some. Implementation stops a
 ### Prototype
 
 #### [NEW] `scratch/prototype-read-only.mjs` and `scratch/prototype-read-only.md`
-- [ ] **TASK-1:** Prototype read-only files before building on them. The scripts aren't shipped. Results go in `scratch/prototype-read-only.md`, and implementation stops after this task to report.
+- [x] **TASK-1:** Prototype read-only files before building on them. The scripts aren't shipped. Results go in `scratch/prototype-read-only.md`, and implementation stops after this task to report.
   - **Node and the OS,** on Windows, macOS and Linux (locally and in CI), and in WSL for a vault on a Windows drive:
     - Does `chmod(path, 0o444)` make a file read-only? Does the flag survive a git checkout of the repo side? (It shouldn't apply there: only vault files are locked.)
     - What fails on a read-only file: an atomic write (temp file renamed over it), a rename, a delete, and moving it to the trash with the `trash` package?
